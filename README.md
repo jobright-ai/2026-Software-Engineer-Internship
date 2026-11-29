@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Intel](http://www.intel.com)** | **[Software Solutions PhD Intern New 2027](https://jobright.ai/jobs/info/6ab6ebd0ba1c25652c610a53?utm_campaign=1079&utm_source=git)** | Hillsboro, OR, United States | On Site | Nov 29 |
+| **[Qualcomm](http://www.qualcomm.com)** | **[FY27 Intern - Software Validation Engineering Internship - Canada (16 months)](https://jobright.ai/jobs/info/6aee333acaf8e660b87dcc7f?utm_campaign=1079&utm_source=git)** | Markham, ON, Canada | On Site | Nov 29 |
+| **[Rivian and Volkswagen Group Technologies](https://rivianvw.tech)** | **[Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)](https://jobright.ai/jobs/info/6ab6cff3ba1c25652c61014a?utm_campaign=1079&utm_source=git)** | Champaign, IL, United States | Hybrid | Nov 29 |
 | **[Ryzoe](https://ryzoe.com)** | **[Trainee (Intern) Full Stack Developer](https://jobright.ai/jobs/info/6b0c00ec35efce80a22a3ba1?utm_campaign=1079&utm_source=git)** | United States | On Site | Nov 29 |
 | **[CNH](http://www.cnhindustrial.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b0becefab74e9fc7aef0b4e?utm_campaign=1079&utm_source=git)** | Tempe, AZ, United States | On Site | Nov 29 |
 | ↳ | **[Embedded Software Engineer Intern 1](https://jobright.ai/jobs/info/6b0bece82baa9fb07ea4bce1?utm_campaign=1079&utm_source=git)** | New Holland, PA, United States | On Site | Nov 29 |
@@ -74,6 +77,7 @@ For a complete list, click the following sortable link below:
 | **[Amazon](https://amazon.com)** | **[Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)](https://jobright.ai/jobs/info/6ab5bc02b3db59402d0fecc2?utm_campaign=1079&utm_source=git)** | Jessup, MD, United States | On Site | Nov 28 |
 | **[Daiichi Sankyo](https://daiichisankyo.us)** | **[DTX Infrastructure Intern](https://jobright.ai/jobs/info/6aee599a5c81f621d3115aec?utm_campaign=1079&utm_source=git)** | Basking Ridge, NJ, United States | On Site | Nov 28 |
 | **[Copart](http://www.copart.com)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6a988529af954907d6573ca1?utm_campaign=1079&utm_source=git)** | Dallas, TX, United States | On Site | Nov 28 |
+| **[IBM](http://www.ibm.com)** | **[Summer Research Intern 2027 - Edge communications processing with AI accelerators](https://jobright.ai/jobs/info/6aef47297bf8e8b9eaf7e7a6?utm_campaign=1079&utm_source=git)** | Yorktown Heights, NY, United States | On Site | Nov 28 |
 | **[Galaxy](https://www.galaxy.com)** | **[2027 Digital Infrastructure Intern - NYC](https://jobright.ai/jobs/info/6aff0b3597dcc4fc8dca81ac?utm_campaign=1079&utm_source=git)** | New York City, NY, United States | On Site | Nov 28 |
 | **[GGP](http://www.ggp.com/)** | **[IT Intern (Summer Internship 6/7/2027 - 8/13/2027)](https://jobright.ai/jobs/info/6ad13b993d3a5aa909b38e65?utm_campaign=1079&utm_source=git)** | Chicago, IL, United States | On Site | Nov 28 |
 | **[Arconic](https://www.arconic.com)** | **[Software Developer Intern](https://jobright.ai/jobs/info/6ab524004873fd3fd8527e97?utm_campaign=1079&utm_source=git)** | Bettendorf, IA, United States | On Site | Nov 28 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Watchfire](https://www.watchfiresigns.com/)** | **[Intern Software Engineering](https://jobright.ai/jobs/info/6a9882b2af954907d6573b9f?utm_campaign=1079&utm_source=git)** | Danville, Illinois, United States | Hybrid | Nov 27 |
 | **[Toyota Research Institute](http://www.tri.global)** | **[Accelerated Science Intern, Multi-Agent Learning and Coordination](https://jobright.ai/jobs/info/6b01528b2ad6cde5ef251704?utm_campaign=1079&utm_source=git)** | Los Altos, CA, United States | Hybrid | Nov 27 |
 | **[Qualitrol](http://www.qualitrolcorp.com)** | **[Research & Development Co-Op (Spring 2027)](https://jobright.ai/jobs/info/6ab413e564816213f2d9721e?utm_campaign=1079&utm_source=git)** | Fairport, NY, United States | On Site | Nov 27 |
-| ↳ | **[Research & Development Co-Op (Fall 2027)](https://jobright.ai/jobs/info/6ab412d0d2f5fbd604be15fa?utm_campaign=1079&utm_source=git)** | Fairport, NY, United States | On Site | Nov 27 |
-| **[Nooks](https://www.nooks.ai)** | **[Software Engineer, Intern](https://jobright.ai/jobs/info/6aeceeb2ab48a7079381fe01?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | Hybrid | Nov 27 |
-| **[Zoox](https://www.zoox.com/)** | **[Software Engineer Intern, Software Systems [Summer 2027]](https://jobright.ai/jobs/info/6aed15bd465e3d23713845ee?utm_campaign=1079&utm_source=git)** | Foster City, CA, United States | Hybrid | Nov 27 |
-| ↳ | **[Information Technology & Applications Intern [Summer 2027]](https://jobright.ai/jobs/info/6aed15bc465e3d23713845ed?utm_campaign=1079&utm_source=git)** | Foster City, CA, United States | Hybrid | Nov 27 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
