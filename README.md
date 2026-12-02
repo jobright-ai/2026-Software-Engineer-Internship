@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[General Dynamics Mission Systems](https://gdmissionsystems.com)** | **[Enterprise Software Asset Management Data Quality - Intern](https://jobright.ai/jobs/info/6b105f996aaa284d4e2018de?utm_campaign=1079&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 02 |
 | **[Farm Bureau Financial Services](https://www.fbfs.com/)** | **[Information Technology (Data Management) Intern – Summer 2027](https://jobright.ai/jobs/info/6b105e3a2359c0f0a54eb093?utm_campaign=1079&utm_source=git)** | West Des Moines, IA, United States | On Site | Dec 02 |
 | **[Teradyne](http://www.teradyne.com)** | **[Software Engineering Intern, Summer 2027, (Teradyne, Tualatin, OR)](https://jobright.ai/jobs/info/6b105da26aaa284d4e2016c1?utm_campaign=1079&utm_source=git)** | Tualatin, OR, United States | On Site | Dec 02 |
 | **[Ciena](http://www.ciena.com)** | **[Software Engineer (Security) - Intern (Winter 2027)](https://jobright.ai/jobs/info/6ad7731b67bec1d0d9c7542b?utm_campaign=1079&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 02 |
@@ -134,14 +135,14 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Design Verification Engineer Intern](https://jobright.ai/jobs/info/6b071ac72c2b1d2eebe12181?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
 | **[McKesson](http://www.mckesson.com)** | **[Software Engineer Intern - Summer 2027](https://jobright.ai/jobs/info/6b0f67e431395938f8c40e4b?utm_campaign=1079&utm_source=git)** | Longmont, CO, United States | On Site | Dec 01 |
 | **[Waites](https://waites.net)** | **[Engineering Intern](https://jobright.ai/jobs/info/6b0f75045f38f8f66eaa1000?utm_campaign=1079&utm_source=git)** | Huntsville, AL, United States | On Site | Dec 01 |
-| **[Simons Foundation](https://www.simonsfoundation.org)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b0f42d0e67c242f7794012f?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
-| ↳ | **[HPC Benchmarking Intern](https://jobright.ai/jobs/info/6b0f42e3e67c242f77940152?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
+| **[Simons Foundation](https://www.simonsfoundation.org)** | **[HPC Benchmarking Intern](https://jobright.ai/jobs/info/6b0f42e3e67c242f77940152?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
+| ↳ | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b0f42d0e67c242f7794012f?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
 | **[Perpay Inc.](http://www.perpay.com)** | **[Software Engineering Internship, Summer 2027](https://jobright.ai/jobs/info/6ad01d4412303667b98a1fda?utm_campaign=1079&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 01 |
 | **[Moloco](http://www.moloco.com/)** | **[Software Engineer Intern (2027 Summer U.S.)](https://jobright.ai/jobs/info/6b0f2492e67c242f7793e864?utm_campaign=1079&utm_source=git)** | Menlo Park, CA, United States | On Site | Dec 01 |
 | **[Proofpoint](http://www.proofpoint.com)** | **[Software Engineering Intern, Agentic Security](https://jobright.ai/jobs/info/6b0f654f31395938f8c40d5c?utm_campaign=1079&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 01 |
-| **[Mariner Finance](http://www.marinerfinance.com)** | **[.NET Developer Intern](https://jobright.ai/jobs/info/6b0dd9b5f91499900ee5a068?utm_campaign=1079&utm_source=git)** | Nottingham, MD, United States | On Site | Dec 01 |
 | **[Yazaki North America](https://www.yii.tech)** | **[Intern, Quality Assurance Methods](https://jobright.ai/jobs/info/6b104a7f0e58d1ef57a40e78?utm_campaign=1079&utm_source=git)** | Canton, MI, United States | On Site | Dec 01 |
 | **[Origin Bank](https://www.origin.bank/en/)** | **[Salesforce Systems Development Intern](https://jobright.ai/jobs/info/6b103fbb2359c0f0a54e9304?utm_campaign=1079&utm_source=git)** | Ruston, LA, United States | On Site | Dec 01 |
+| **[Allstate](http://www.allstate.com)** | **[Allstate Technology Solutions Internship - Summer 2027](https://jobright.ai/jobs/info/6b1066810e58d1ef57a426ce?utm_campaign=1079&utm_source=git)** | IL, United States | Remote | Dec 01 |
 | **[By Light Professional IT Services](http://www.bylight.com)** | **[AI Intern](https://jobright.ai/jobs/info/6b0f3a601878ab7c82033f0e?utm_campaign=1079&utm_source=git)** | Orlando, FL, United States | On Site | Dec 01 |
 | **[Ralliant](https://investors.ralliant.com/)** | **[Applications Engineering Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0f5e30e67c242f779412ce?utm_campaign=1079&utm_source=git)** | Beaverton, OR, United States | On Site | Dec 01 |
 | **[FEG Investment Advisors](http://www.feg.com)** | **[Software Engineering Intern (Spring 2027)](https://jobright.ai/jobs/info/6b0f34b731395938f8c3f085?utm_campaign=1079&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 01 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Ralliant](https://investors.ralliant.com/)** | **[Software Architecture Intern (Summer 2027)](https://jobright.ai/jobs/info/6b0f450e1878ab7c820343f8?utm_campaign=1079&utm_source=git)** | Beaverton, OR, United States | Hybrid | Dec 01 |
 | **[Quartz Health Solutions](https://quartzbenefits.com/)** | **[Architecture Intern](https://jobright.ai/jobs/info/6b0f3a4a3537ca63765f599f?utm_campaign=1079&utm_source=git)** | Madison, WI, United States | On Site | Dec 01 |
 | **[The Walt Disney Company](https://thewaltdisneycompany.com)** | **[Software Engineering Intern, Summer 2027 Disney Experiences Orlando,  Florida / Glendale,  California Dec. 01, 2026](https://jobright.ai/jobs/info/6b0f2fdaf9455b0083abf8ca?utm_campaign=1079&utm_source=git)** | Orlando, FL, United States | On Site | Dec 01 |
-| **[Palantir Technologies](http://www.palantir.com)** | **[Software Engineer, Internship - Query Engines](https://jobright.ai/jobs/info/6ad6afaa52aa6152bb697c18?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
