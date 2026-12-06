@@ -84,7 +84,7 @@ For a complete list, click the following sortable link below:
 | **[Palantir Technologies](http://www.palantir.com)** | **[Software Engineer, Internship - Defense Tech](https://jobright.ai/jobs/info/6a429849ff87fd527f984c59?utm_campaign=1079&utm_source=git)** | Washington, D.C., United States | On Site | Dec 05 |
 | **[IBM](http://www.ibm.com)** | **[Microarchitecture / Software Intern 2027 - AI Accelerators Research](https://jobright.ai/jobs/info/6aea6473897466e69e31ea4d?utm_campaign=1079&utm_source=git)** | Yorktown Heights, NY, United States | On Site | Dec 05 |
 | **[Amazon](https://amazon.com)** | **[Software Development Engineer Intern - Summer 2027 (USA)](https://jobright.ai/jobs/info/6aac8191636cddf7396f4523?utm_campaign=1079&utm_source=git)** | Detroit, MI, United States | On Site | Dec 05 |
-| **[SWBC](https://www.swbc.com)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6aa0790ca2266b538d230a6b?utm_campaign=1079&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 05 |
+| **[SWBC](https://www.swbc.com)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6aa084793b5aa83237b09a7c?utm_campaign=1079&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 05 |
 | **[Pinterest](https://www.pinterest.com/)** | **[Software Engineering Intern 2027 (Toronto)](https://jobright.ai/jobs/info/6abe969f4ac55253f5d617a6?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 05 |
 | **[CME Group](http://www.cmegroup.com)** | **[Software Engineering Fellowship - Summer 2027](https://jobright.ai/jobs/info/6af5f6d0323c531f31e2e683?utm_campaign=1079&utm_source=git)** | Chicago, Illinois, United States | Hybrid | Dec 05 |
 | **[Electric Power Engineers](https://www.epeconsulting.com)** | **[Software Power Systems Engineering Intern](https://jobright.ai/jobs/info/6af77bb3c7349029d709648a?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 05 |
@@ -134,10 +134,10 @@ For a complete list, click the following sortable link below:
 | **[ByteDance](http://bytedance.com)** | **[Software Engineer - Intern (CIS) - 2027 Start](https://jobright.ai/jobs/info/6b112b5d21c4a2a667e95bf7?utm_campaign=1079&utm_source=git)** | Seattle, WA, United States | On Site | Dec 05 |
 | **[TTM Technologies](https://www.ttm.com)** | **[Software Engineering Internship](https://jobright.ai/jobs/info/6aa1a7e73272060a8e3f156b?utm_campaign=1079&utm_source=git)** | Farmingdale, NY, United States | On Site | Dec 05 |
 | **[Aptiv](http://www.aptiv.com)** | **[HVP/Cert Engineering Intern](https://jobright.ai/jobs/info/6acd728c002e496d4bef23e7?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 05 |
-| ↳ | **[HVP/Cert  Engineering Intern](https://jobright.ai/jobs/info/6acd7279e7a1d93332111abe?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 05 |
-| ↳ | **[HVP/Cert  Engineer Intern](https://jobright.ai/jobs/info/6ada4d0154bbabbab0714a7a?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 05 |
+| ↳ | **[HVP/Cert  Engineer Intern](https://jobright.ai/jobs/info/6ada4d02e4b94611ab85b141?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 05 |
 | ↳ | **[HVP/Cert   Engineering Intern](https://jobright.ai/jobs/info/6acd7273ddd23cce28a125a2?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 05 |
-| ↳ | **[Engineering Intern](https://jobright.ai/jobs/info/6acdb54377057049843fff78?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 05 |
+| ↳ | **[HVP/Cert  Engineering Intern](https://jobright.ai/jobs/info/6acd7279e7a1d93332111abe?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 05 |
+| ↳ | **[Engineering Intern](https://jobright.ai/jobs/info/6adc854e5dc7953215a370af?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 05 |
 | ↳ | **[Engineering Intern](https://jobright.ai/jobs/info/6a0c10d94d93203636875a7e?utm_campaign=1079&utm_source=git)** | CAN Kanata (2), ON | On Site | Dec 05 |
 | ↳ | **[Engineering Intern](https://jobright.ai/jobs/info/6a524d448576ec69c014b4ee?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | Hybrid | Dec 05 |
 | **[HDR](http://www.hdrinc.com)** | **[Software Development Intern (Summer 2027)](https://jobright.ai/jobs/info/6ada75394c3adc437cecd1c5?utm_campaign=1079&utm_source=git)** | Omaha, NE, United States | On Site | Dec 05 |
