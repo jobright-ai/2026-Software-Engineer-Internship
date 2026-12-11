@@ -57,7 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Asana](https://asana.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b1b0b9bb24cbc6d6832bd98?utm_campaign=1079&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 10 |
 | **[Mackenzie Investments](https://www.mackenzieinvestments.com/)** | **[Summer Intern 2027 - Investment Management, Fixed Income Platform Engineering](https://jobright.ai/jobs/info/6b1b2a99e958dcd034888073?utm_campaign=1079&utm_source=git)** | Greater Toronto Area, Ontario, Canada | Hybrid | Dec 10 |
+| **[ABB](https://global.abb/group/en)** | **[Application Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e2157f91499900ee5c786?utm_campaign=1079&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 10 |
 | **[Bosch](http://www.bosch.com)** | **[A.I. Integration Intern](https://jobright.ai/jobs/info/6b1b2980e958dcd034887f36?utm_campaign=1079&utm_source=git)** | Albion, Indiana, United States | On Site | Dec 10 |
 | **[Mouser](http://mouser.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b1b271b1cfd1407e7fe0e86?utm_campaign=1079&utm_source=git)** | Mansfield, TX, United States | On Site | Dec 10 |
 | **[General Dynamics](https://www.gd.com)** | **[Software Test Engineering Intern](https://jobright.ai/jobs/info/6b1b270fb24cbc6d6832c87a?utm_campaign=1079&utm_source=git)** | Dedham, MA, United States | On Site | Dec 10 |
@@ -69,7 +71,6 @@ For a complete list, click the following sortable link below:
 | **[BAE Systems](http://www.baesystems.com)** | **[Technical Intern 3](https://jobright.ai/jobs/info/6b1b225b4bab701e690cbe20?utm_campaign=1079&utm_source=git)** | Nashua, NH, United States | On Site | Dec 10 |
 | **[Samsung Research America (SRA)](http://www.sra.samsung.com/)** | **[2027 Summer Intern, Software Engineer, Knox Security](https://jobright.ai/jobs/info/6b1b2247c4310730532549d1?utm_campaign=1079&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 10 |
 | **[Humble Robotics](https://humblerobotics.ai)** | **[Embedded Software Engineer, 2027 Internship](https://jobright.ai/jobs/info/6b1b220f4bab701e690cbde6?utm_campaign=1079&utm_source=git)** | San Francisco | On Site | Dec 10 |
-| **[Asana](https://asana.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b1b0b9bb24cbc6d6832bd98?utm_campaign=1079&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 10 |
 | **[PACCAR](http://www.paccar.com/)** | **[Summer Internship 2027 - Vehicle Software and Diagnostics Engineer](https://jobright.ai/jobs/info/6b1b160462673928271bc073?utm_campaign=1079&utm_source=git)** | Mount Vernon, WA, United States | On Site | Dec 10 |
 | **[SEKISUI KYDEX](https://kydex.com)** | **[IT Programmer Analyst Intern SUMMER](https://jobright.ai/jobs/info/6b1b0fcacff1146cbfb4974f?utm_campaign=1079&utm_source=git)** | Bloomsburg, PA, United States | On Site | Dec 10 |
 | **[ENFOS](http://www.enfos.com/)** | **[Software Engineer Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1b0bdf5eb9f35750a9932e?utm_campaign=1079&utm_source=git)** | Chicago, IL, United States | On Site | Dec 10 |
@@ -101,7 +102,7 @@ For a complete list, click the following sortable link below:
 | **[Analog Devices](http://www.analog.com)** | **[Embedded Software Engineer Intern](https://jobright.ai/jobs/info/6aa95ee3eff87f571fc995fb?utm_campaign=1079&utm_source=git)** | Wilmington, MA, United States | On Site | Dec 10 |
 | **[RTX](http://rtx.com/)** | **[Software Engineering Intern (E2D-IN-1)](https://jobright.ai/jobs/info/6b1ad7aa49662caa721ade34?utm_campaign=1079&utm_source=git)** | Sterling, VA, United States | On Site | Dec 10 |
 | **[Motorola Solutions](http://www.motorolasolutions.com)** | **[2027 Summer Internship - Embedded Software](https://jobright.ai/jobs/info/6b1ad88f33da2cbc90ec3503?utm_campaign=1079&utm_source=git)** | Schaumburg, IL, United States | On Site | Dec 10 |
-| **[SWBC](https://www.swbc.com)** | **[Integration Analyst Intern](https://jobright.ai/jobs/info/6ae129b66679108488c419d0?utm_campaign=1079&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 10 |
+| **[SWBC](https://www.swbc.com)** | **[Integration Analyst Intern](https://jobright.ai/jobs/info/6ae10c8205a39c3e2c70f7f5?utm_campaign=1079&utm_source=git)** | San Antonio, TX, United States | On Site | Dec 10 |
 | **[CNH](http://www.cnhindustrial.com)** | **[Test Engineer Intern](https://jobright.ai/jobs/info/6b152ab27a738ffbabad7225?utm_campaign=1079&utm_source=git)** | Sioux Falls, SD, United States | On Site | Dec 10 |
 | **[Salesforce](https://www.salesforce.com)** | **[Summer 2027 Intern - Demand & Delivery](https://jobright.ai/jobs/info/6b1ab42cb24cbc6d68329885?utm_campaign=1079&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 10 |
 | **[Allied Consultants, Inc.](https://www.alliedconsultants.com/)** | **[Software Developer Intern](https://jobright.ai/jobs/info/6b1ad7cc8a4d453428afd7f8?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 10 |
@@ -147,7 +148,7 @@ For a complete list, click the following sortable link below:
 | **[ICE](https://www.ice.com)** | **[Summer Internship Program 2027 - Software Engineering Intern, Java](https://jobright.ai/jobs/info/6adbc32946a8cabdc1ff4981?utm_campaign=1079&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 10 |
 | **[PTC](https://www.ptc.com/en)** | **[Onshape QA Intern (Summer 2027)](https://jobright.ai/jobs/info/6ae080e79e3e874dbfbb491c?utm_campaign=1079&utm_source=git)** | Boston, MA, United States | On Site | Dec 10 |
 | ↳ | **[Full-Stack Engineering Intern, Cloud Data Management (CAD)](https://jobright.ai/jobs/info/6aff774a865dbcc3f26fc8e0?utm_campaign=1079&utm_source=git)** | Boston, MA, United States | On Site | Dec 10 |
-| **[KLA](https://www.kla.com)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6afdc1580324c008a17e0ae0?utm_campaign=1079&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 10 |
+| **[KLA](https://www.kla.com)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b0f021a7e6652edfa94daa3?utm_campaign=1079&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 10 |
 | ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b14c310762b44279960dc5a?utm_campaign=1079&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 10 |
 | **[CACI International Inc](https://www.caci.com)** | **[Cleared Software Engineer Intern - Summer 2027](https://jobright.ai/jobs/info/6b1a1de4cb7d2a9b3f64d9af?utm_campaign=1079&utm_source=git)** | Denver, CO, United States | On Site | Dec 10 |
 | **[Garmin](https://www.garmin.com/en-US/)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b1ab77e8bc4b81ca059c30e?utm_campaign=1079&utm_source=git)** | Tucson, AZ, United States | On Site | Dec 10 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[T-Mobile](https://www.t-mobile.com)** | **[Summer 2027 Software Engineering Internship](https://jobright.ai/jobs/info/6b1a928c33da2cbc90ec1b21?utm_campaign=1079&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 10 |
 | **[IDEMIA Public Security](https://www.idemia.com/business/idemia-public-security)** | **[Information Technology Internship](https://jobright.ai/jobs/info/6ac41a8f8ff3fb9b3bc8413c?utm_campaign=1079&utm_source=git)** | Oakville, ON, Canada | Hybrid | Dec 10 |
 | **[Courier Health](https://www.courierhealth.com)** | **[Software Engineering Intern (Summer 2027)](https://jobright.ai/jobs/info/6ac51cc00e027c0f3b3acdc3?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
-| **[Federal Home Loan Bank of Indianapolis (FHLBI)](https://www.fhlbi.com)** | **[Automation Quality Engineer Intern](https://jobright.ai/jobs/info/6ae22b7f6679108488c48723?utm_campaign=1079&utm_source=git)** | Indianapolis, IN, United States | Hybrid | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
