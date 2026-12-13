@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[P2S](http://p2seng.com)** | **[Software Development Internship - Summer 2027](https://jobright.ai/jobs/info/6b156707a46132e54641a5ab?utm_campaign=1079&utm_source=git)** | Long Beach, CA, United States | On Site | Dec 13 |
 | **[Hologic, Inc.](http://www.hologic.com)** | **[Co-op, Software Engineer](https://jobright.ai/jobs/info/6b1b5be5e958dcd034889746?utm_campaign=1079&utm_source=git)** | Marlborough, MA, United States | On Site | Dec 13 |
 | **[Armadin](https://www.armadin.com)** | **[Summer 2027 Internship - Member of Technical Staff - Agent Systems](https://jobright.ai/jobs/info/6a97927369f1367060354243?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 13 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Software Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/6aa46c9f422289703bd6690f?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 13 |
@@ -69,8 +70,8 @@ For a complete list, click the following sortable link below:
 | **[Rivian](http://www.rivian.com)** | **[Controls, Automation & Embedded Software - Summer 2027 Internships](https://jobright.ai/jobs/info/6ac931c9fcdafb60c6a4b458?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 13 |
 | **[ByteDance](http://bytedance.com)** | **[Software Engineer Project Intern (Developer Infrastructure) - 2027 Start](https://jobright.ai/jobs/info/6ac8fd34fcdafb60c6a4a261?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 13 |
 | **[Badger Meter](http://badgermeter.com)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6ac7bc0ffcdafb60c6a45626?utm_campaign=1079&utm_source=git)** | Escondido, CA, United States | On Site | Dec 13 |
-| **[Aptiv](http://www.aptiv.com)** | **[Engineering Intern](https://jobright.ai/jobs/info/6ac89d01d4a5a0370740ed29?utm_campaign=1079&utm_source=git)** | Walnut Creek, CA, United States | On Site | Dec 13 |
-| ↳ | **[Intern - Compiler Team](https://jobright.ai/jobs/info/6ac89d03d4a5a0370740ed2a?utm_campaign=1079&utm_source=git)** | Walnut Creek, CA, United States | On Site | Dec 13 |
+| **[Aptiv](http://www.aptiv.com)** | **[Intern - Compiler Team](https://jobright.ai/jobs/info/6ac89d03d4a5a0370740ed2a?utm_campaign=1079&utm_source=git)** | Walnut Creek, CA, United States | On Site | Dec 13 |
+| ↳ | **[Engineering Intern](https://jobright.ai/jobs/info/6ac89d01d4a5a0370740ed29?utm_campaign=1079&utm_source=git)** | Walnut Creek, CA, United States | On Site | Dec 13 |
 | ↳ | **[Engineering Intern](https://jobright.ai/jobs/info/6ac89d06c3a8af9c54a0735d?utm_campaign=1079&utm_source=git)** | Walnut Creek, CA, United States | On Site | Dec 13 |
 | **[Nintendo](http://nintendo.com)** | **[Intern - Software Engineer, Graphics (NTD)](https://jobright.ai/jobs/info/6ae4ec5777c09cb3bd4b0363?utm_campaign=1079&utm_source=git)** | Redmond, WA, United States | On Site | Dec 13 |
 | ↳ | **[Intern - Software Engineer, Performance Tools (NTD)](https://jobright.ai/jobs/info/6ae4f43dd7424a2a828ea54d?utm_campaign=1079&utm_source=git)** | Redmond, WA, United States | On Site | Dec 13 |
@@ -152,9 +153,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Tera Agents Software Engineering Intern](https://jobright.ai/jobs/info/6b00e852df73191d2e6af8a0?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 12 |
 | ↳ | **[Software Engineer Intern — Agentic Database](https://jobright.ai/jobs/info/6b03be595da88988c83fddf9?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | Remote | Dec 12 |
 | ↳ | **[Software Engineering Intern — AI Observability](https://jobright.ai/jobs/info/6b03be5b754c32e575312f89?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 12 |
-| **[NirApad9](https://www.nirapad9.com)** | **[Front End Developer \- Internship](https://jobright.ai/jobs/info/6a51252402522b5b722e7f0c?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 11 |
-| ↳ | **[Front End Developer \- Internship](https://jobright.ai/jobs/info/6848d6bc8af5a8702e6eff27?utm_campaign=1079&utm_source=git)** | Remote job | Remote | Dec 11 |
+| **[NirApad9](https://www.nirapad9.com)** | **[Front End Developer \- Internship](https://jobright.ai/jobs/info/6848d6bc8af5a8702e6eff27?utm_campaign=1079&utm_source=git)** | Remote job | Remote | Dec 11 |
+| ↳ | **[Front End Developer \- Internship](https://jobright.ai/jobs/info/6a51252402522b5b722e7f0c?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 11 |
 | **[Siemens EDA (Siemens Digital Industries Software)](https://www.siemens.com)** | **[Strategic Student Program: Software Development Intern (Summer 2027, EDA)](https://jobright.ai/jobs/info/6b1ce8f9ca2a1f46a594627c?utm_campaign=1079&utm_source=git)** | Burlington, MA, United States | Hybrid | Dec 11 |
 | **[Hewlett Packard Enterprise](https://www.hpe.com)** | **[Cloud Developer Intern](https://jobright.ai/jobs/info/6b1b6331e958dcd034889aeb?utm_campaign=1079&utm_source=git)** | Sunnyvale, CA, United States | Hybrid | Dec 11 |
-| **[CGI](https://www.cgi.com)** | **[Software Developer Intern – Summer Internship Program](https://jobright.ai/jobs/info/6b1ab722cff1146cbfb46f9b?utm_campaign=1079&utm_source=git)** | Plymouth Meeting, PA, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
