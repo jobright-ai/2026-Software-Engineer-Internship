@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Octaura](https://www.octaura.com)** | **[Intern, Software Engineering](https://jobright.ai/jobs/info/6afacc8c08edce8b5f75ae51?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | **[SEPHORA](https://www.sephora.com)** | **[Intern, eCommerce Engineering](https://jobright.ai/jobs/info/6b203e2f22255db1d5b2a8be?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 14 |
 | **[Tesla](https://www.tesla.com)** | **[Internship, Content Integration Engineer, Vehicle Firmware (Summer 2027)](https://jobright.ai/jobs/info/6b20bed4999440b862fdd6e8?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 14 |
 | **[Infleqtion](https://www.infleqtion.com)** | **[Summer 2027 Software Engineering Intern](https://jobright.ai/jobs/info/6b20c461e8907145b65b7e20?utm_campaign=1079&utm_source=git)** | Boulder, CO, United States | Hybrid | Dec 14 |
@@ -141,8 +142,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Embedded Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6ac32e91d9621c5b2839c63f?utm_campaign=1079&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 14 |
 | **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Software Engineer Intern (Tech and Product) - 2027 Summer](https://jobright.ai/jobs/info/6b042248c8533c23e3c34029?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Embedded Engineering Intern - Summer 2027 (U.S. Person Required)](https://jobright.ai/jobs/info/6a91e27c9864261ccd29f747?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 14 |
-| **[Qualcomm](http://www.qualcomm.com)** | **[Multimedia Engineering Internship – Summer 2027](https://jobright.ai/jobs/info/6aad87113dbb1f8967cee0d6?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
-| ↳ | **[Software Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6aadbe8a2e757fcb5c8ba2ca?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
+| **[Qualcomm](http://www.qualcomm.com)** | **[Software Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6aadbe8a2e757fcb5c8ba2ca?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
+| ↳ | **[Multimedia Engineering Internship – Summer 2027](https://jobright.ai/jobs/info/6aad87113dbb1f8967cee0d6?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Software Engineering Intern - Summer 2027 (U.S. Person Required)](https://jobright.ai/jobs/info/6a91e25f8e5968545337833f?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 14 |
 | **[Armadin](https://www.armadin.com)** | **[Summer 2027 Internship -  Member of Technical Staff -  Frontend](https://jobright.ai/jobs/info/6ace8e7b4f3229123da3ce5b?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 14 |
 | **[Qualcomm](http://www.qualcomm.com)** | **[Embedded Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6ac05ffa4ac55253f5d68e5d?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Affirm](https://www.affirm.com)** | **[IT Engineer Intern (Early Careers Summer 2027)](https://jobright.ai/jobs/info/6ac9612b6355f8776ff18d8a?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer Student Opportunities RBC Borealis - Software Developer, 4-8 Months](https://jobright.ai/jobs/info/6b1f8f6e5db7d5b78193944c?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months](https://jobright.ai/jobs/info/6b1f8f78e8907145b65b3d9e?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
-| ↳ | **[2027 Summer Capital Markets QTS, Software Developer (Montreal), 4 Months](https://jobright.ai/jobs/info/6b1f8f808c0267a49446141f?utm_campaign=1079&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
