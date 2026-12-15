@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[SEPHORA](https://www.sephora.com)** | **[Intern, eCommerce Engineering](https://jobright.ai/jobs/info/6b203e2f22255db1d5b2a8be?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 14 |
+| **[Tesla](https://www.tesla.com)** | **[Internship, Content Integration Engineer, Vehicle Firmware (Summer 2027)](https://jobright.ai/jobs/info/6b20bed4999440b862fdd6e8?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 14 |
 | **[Infleqtion](https://www.infleqtion.com)** | **[Summer 2027 Software Engineering Intern](https://jobright.ai/jobs/info/6b20c461e8907145b65b7e20?utm_campaign=1079&utm_source=git)** | Boulder, CO, United States | Hybrid | Dec 14 |
 | **[RTX](http://rtx.com/)** | **[Software Engineering Co-op (Fall/Spring 2027)](https://jobright.ai/jobs/info/6b208491a3e8a71b2c7e0ec6?utm_campaign=1079&utm_source=git)** | Cedar Rapids, IA, United States | On Site | Dec 14 |
 | **[Coinbase](https://www.coinbase.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6aa08bd3dbc0e60e37e0e53a?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 14 |
@@ -64,7 +66,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Summer 2027 Embedded Systems Intern - Time-Sensitive Networks](https://jobright.ai/jobs/info/6b20c470b60c288f0739e07f?utm_campaign=1079&utm_source=git)** | Louisville, CO, United States | On Site | Dec 14 |
 | ↳ | **[Summer 2027 Software Engineering Intern](https://jobright.ai/jobs/info/6b20c467b85f755e2216fd44?utm_campaign=1079&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 14 |
 | **[WSP in the U.S.](https://www.wsp.com/en-us)** | **[GIS Intern](https://jobright.ai/jobs/info/6b208e45e336e7f922a2db0d?utm_campaign=1079&utm_source=git)** | Lakewood, CO, United States | On Site | Dec 14 |
-| **[Tesla](https://www.tesla.com)** | **[Internship, Content Integration Engineer, Vehicle Firmware (Summer 2027)](https://jobright.ai/jobs/info/6b20bed4999440b862fdd6e8?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 14 |
 | **[Staples](http://www.staples.com)** | **[MarTech Software Engineer Intern](https://jobright.ai/jobs/info/6b2063498c0267a4944642cc?utm_campaign=1079&utm_source=git)** | Framingham, MA, United States | On Site | Dec 14 |
 | **[Tesla](https://www.tesla.com)** | **[Internship, Content Integration Engineer, Vehicle Firmware (Summer 2027)](https://jobright.ai/jobs/info/6b209127a3e8a71b2c7e1246?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 14 |
 | **[7-Eleven](http://www.7-eleven.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6aed5a25a3da3840d4abadc8?utm_campaign=1079&utm_source=git)** | Irving, TX, United States | On Site | Dec 14 |
@@ -109,7 +110,6 @@ For a complete list, click the following sortable link below:
 | **[indie.inc](https://www.indie.inc)** | **[Camera Host Tools Intern](https://jobright.ai/jobs/info/6b060fc371c8f4e3660eb16d?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Palantir Technologies](http://www.palantir.com)** | **[Software Engineer, Internship - Connectivity Platform and Product](https://jobright.ai/jobs/info/6af34a5e769e9374033c4b73?utm_campaign=1079&utm_source=git)** | Denver, CO, United States | On Site | Dec 14 |
 | ↳ | **[Software Engineer, Internship - Connectivity Platform and Product](https://jobright.ai/jobs/info/6af34a597c81de7a524be02e?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
-| **[WG Business Enterprises, LLC](https://wgbusinessenterprises.com)** | **[Back-End WordPress Development Intern](https://jobright.ai/jobs/info/6b2033a5e336e7f922a2bc7f?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 14 |
 | **[Pivotal](https://pivotal.aero)** | **[Internship, Quality (Spring 2027)](https://jobright.ai/jobs/info/6b2032ef0f54700d3388dd05?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 14 |
 | **[CohnReznick](http://www.cohnreznick.com/)** | **[Back-End Developer Summer 2027 Internship – Boca Raton, Jupiter, Miami, or Sunrise, FL](https://jobright.ai/jobs/info/6b2012b0b60c288f0739aee5?utm_campaign=1079&utm_source=git)** | Boca Raton, FL, United States | Hybrid | Dec 14 |
 | **[State Bar of California](http://calbar.ca.gov)** | **[Summer Internship in the Office of Information Technology](https://jobright.ai/jobs/info/6b202d5522255db1d5b2a2ec?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 14 |
@@ -154,7 +154,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Software Engineer Intern (Global Payment Infra and SRE) - 2027 Summer](https://jobright.ai/jobs/info/6b1fc7dde336e7f922a2a480?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Summer Student Opportunities Technology & Operations - Software Developer, 8-12 Months](https://jobright.ai/jobs/info/6b1f9b39cc9b43b09beb28e7?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | **[Affirm](https://www.affirm.com)** | **[IT Engineer Intern (Early Careers Summer 2027)](https://jobright.ai/jobs/info/6ac9612b6355f8776ff18d8a?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 14 |
-| **[RBC](https://www.rbc.com)** | **[2027 Summer Capital Markets QTS, Software Developer (Montreal), 4 Months](https://jobright.ai/jobs/info/6b1f8f808c0267a49446141f?utm_campaign=1079&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 14 |
-| ↳ | **[2027 Summer Student Opportunities RBC Borealis - Software Developer, 4-8 Months](https://jobright.ai/jobs/info/6b1f8f6e5db7d5b78193944c?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
+| **[RBC](https://www.rbc.com)** | **[2027 Summer Student Opportunities RBC Borealis - Software Developer, 4-8 Months](https://jobright.ai/jobs/info/6b1f8f6e5db7d5b78193944c?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 | ↳ | **[2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months](https://jobright.ai/jobs/info/6b1f8f78e8907145b65b3d9e?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
+| ↳ | **[2027 Summer Capital Markets QTS, Software Developer (Montreal), 4 Months](https://jobright.ai/jobs/info/6b1f8f808c0267a49446141f?utm_campaign=1079&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
