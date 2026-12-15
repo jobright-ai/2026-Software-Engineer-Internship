@@ -57,6 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Unisys](http://www.unisys.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b2114f1232bf49fe2e6f2ad?utm_campaign=1079&utm_source=git)** | Eagan, MN, United States | On Site | Dec 15 |
+| **[Ahold Delhaize USA](https://www.adusa.com)** | **[Fall Software Engineer Distribution & Transportation Co-op](https://jobright.ai/jobs/info/6b04671f566251ad7b8616a2?utm_campaign=1079&utm_source=git)** | Quincy, MA, United States | Hybrid | Dec 15 |
+| **[Aptiv](http://www.aptiv.com)** | **[Cloud Engineer Intern](https://jobright.ai/jobs/info/6acd7272e7a1d93332111ab9?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 15 |
+| **[Micron Technology](http://www.micron.com)** | **[Intern - IT Software Engineer](https://jobright.ai/jobs/info/6b12d8637a4d7d5d6e9197c6?utm_campaign=1079&utm_source=git)** | Boise, ID, United States | On Site | Dec 15 |
+| **[Adobe](http://www.adobe.com)** | **[2027 Intern - Applied and Research Scientist/Engineer](https://jobright.ai/jobs/info/6ac3f148d9621c5b2839ebb2?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 15 |
 | **[ICONIQ](https://www.iconiq.com)** | **[2027 Engineering Intern](https://jobright.ai/jobs/info/6b20f9745db7d5b78193dd84?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 15 |
 | **[Tyler Technologies](https://www.tylertech.com)** | **[Software Development Intern, Summer 2027](https://jobright.ai/jobs/info/6ab18f1c191d8c340dbdb658?utm_campaign=1079&utm_source=git)** | Yarmouth, ME, United States | On Site | Dec 15 |
 | **[Seven Research](https://sevenresearch.com)** | **[Algorithmic Developer - Summer Intern](https://jobright.ai/jobs/info/6a45726148d2f00f2a86d969?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
@@ -146,15 +151,10 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Embedded Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6ac32e91d9621c5b2839c63f?utm_campaign=1079&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 14 |
 | **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Software Engineer Intern (Tech and Product) - 2027 Summer](https://jobright.ai/jobs/info/6b042248c8533c23e3c34029?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Embedded Engineering Intern - Summer 2027 (U.S. Person Required)](https://jobright.ai/jobs/info/6a91e27c9864261ccd29f747?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 14 |
-| **[Qualcomm](http://www.qualcomm.com)** | **[Multimedia Engineering Internship – Summer 2027](https://jobright.ai/jobs/info/6aad87113dbb1f8967cee0d6?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
-| ↳ | **[Software Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6aadbe8a2e757fcb5c8ba2ca?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
+| **[Qualcomm](http://www.qualcomm.com)** | **[Software Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6aadbe8a2e757fcb5c8ba2ca?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
+| ↳ | **[Multimedia Engineering Internship – Summer 2027](https://jobright.ai/jobs/info/6aad87113dbb1f8967cee0d6?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Software Engineering Intern - Summer 2027 (U.S. Person Required)](https://jobright.ai/jobs/info/6a91e25f8e5968545337833f?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 14 |
 | **[Armadin](https://www.armadin.com)** | **[Summer 2027 Internship -  Member of Technical Staff -  Frontend](https://jobright.ai/jobs/info/6ace8e7b4f3229123da3ce5b?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 14 |
 | **[Qualcomm](http://www.qualcomm.com)** | **[Embedded Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6ac05ffa4ac55253f5d68e5d?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
 | **[RBC](https://www.rbc.com)** | **[2027 Wealth Management, Summer Technology/Developer (4-16 months)](https://jobright.ai/jobs/info/6b1f8f6be8907145b65b3d9c?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
-| **[Scotiabank](https://www.scotiabank.com)** | **[Velocity - GWO - Analyst Internship/Co-op (12-Month) - Fall 2027](https://jobright.ai/jobs/info/6b1f7892e336e7f922a29e53?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
-| **[ByteDance](http://bytedance.com)** | **[Software Engineer Intern (AML-Engine-Orchestration) - 2027 Start](https://jobright.ai/jobs/info/6b1fc7fb5db7d5b781939911?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
-| ↳ | **[Software Engineer Project Intern (Developer Infrastructure) - 2027 Start](https://jobright.ai/jobs/info/6b1fc7e6e8907145b65b4225?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
-| ↳ | **[Software Engineer Intern (Global Payment - Risk & Compliance) - 2027 Summer](https://jobright.ai/jobs/info/6b1fc7e4a3e8a71b2c7dd8df?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
-| ↳ | **[Software Engineer Intern (Global Payment Infra and SRE) - 2027 Summer](https://jobright.ai/jobs/info/6b1fc7dde336e7f922a2a480?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
