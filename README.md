@@ -57,6 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[KLA](https://www.kla.com)** | **[Software Engineering Intern – Tooling Analytics & Automation](https://jobright.ai/jobs/info/6b207c598c0267a494464a04?utm_campaign=1079&utm_source=git)** | Ann Arbor, MI, United States | On Site | Dec 15 |
+| ↳ | **[Software Engineering Intern – Tooling Analytics & Automation](https://jobright.ai/jobs/info/6b2080d74ae9a950287bdbd1?utm_campaign=1079&utm_source=git)** | Ann Arbor, MI, United States | On Site | Dec 15 |
+| **[Qualcomm](http://www.qualcomm.com)** | **[Software Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6aadbe8a2e757fcb5c8ba2ca?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 15 |
+| ↳ | **[IT Infrastructure & Cloud Engineering Internship – Summer 2027](https://jobright.ai/jobs/info/6aad871e3d96632d741ae79c?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 15 |
+| **[The Nuclear Company](https://www.thenuclearcompany.com)** | **[Summer 2027 Software Engineering Intern](https://jobright.ai/jobs/info/6a76227db17cba569035ccac?utm_campaign=1079&utm_source=git)** | Washington, DC, United States | On Site | Dec 15 |
 | **[Unisys](http://www.unisys.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b2114f1232bf49fe2e6f2ad?utm_campaign=1079&utm_source=git)** | Eagan, MN, United States | On Site | Dec 15 |
 | **[Ahold Delhaize USA](https://www.adusa.com)** | **[Fall Software Engineer Distribution & Transportation Co-op](https://jobright.ai/jobs/info/6b04671f566251ad7b8616a2?utm_campaign=1079&utm_source=git)** | Quincy, MA, United States | Hybrid | Dec 15 |
 | **[Aptiv](http://www.aptiv.com)** | **[Cloud Engineer Intern](https://jobright.ai/jobs/info/6acd7272e7a1d93332111ab9?utm_campaign=1079&utm_source=git)** | Kanata, ON, Canada | On Site | Dec 15 |
@@ -90,7 +95,6 @@ For a complete list, click the following sortable link below:
 | **[CN](http://www.cn.ca)** | **[Intern-Stage Software Engineering Developer - Développeur en génie logiciel](https://jobright.ai/jobs/info/6b207bf5999440b862fdca84?utm_campaign=1079&utm_source=git)** | Montreal, QC, Canada | Hybrid | Dec 14 |
 | **[Starkey México](https://www.starkey.com.mx/)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b203bbfe336e7f922a2bfb9?utm_campaign=1079&utm_source=git)** | Eden Prairie, MN, United States | On Site | Dec 14 |
 | **[Foot Locker](http://www.footlocker-inc.com)** | **[Technology, IOS Mobile Engineering - Intern](https://jobright.ai/jobs/info/6b20562acc9b43b09beb5012?utm_campaign=1079&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
-| **[Contezy](https://www.contezy.com/)** | **[Code Audit Intern](https://jobright.ai/jobs/info/6b20775f4ae9a950287bd958?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 14 |
 | **[Xscape Photonics Inc](https://www.xscapephotonics.com/)** | **[Firmware Development Internship](https://jobright.ai/jobs/info/6b202b7c0f54700d3388dac3?utm_campaign=1079&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 14 |
 | **[Intel](http://www.intel.com)** | **[Software Engineer Undergraduate Intern](https://jobright.ai/jobs/info/6b20b47e4ae9a950287be5bd?utm_campaign=1079&utm_source=git)** | Hillsboro, OR, United States | On Site | Dec 14 |
 | **[Booz Allen Hamilton](http://www.boozallen.com)** | **[University, 2027 Summer Games Software Developer Intern - McLean, VA](https://jobright.ai/jobs/info/6b04dc877fd2e33bde097f73?utm_campaign=1079&utm_source=git)** | McLean, VA, United States | On Site | Dec 14 |
@@ -151,10 +155,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Embedded Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6ac32e91d9621c5b2839c63f?utm_campaign=1079&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 14 |
 | **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Software Engineer Intern (Tech and Product) - 2027 Summer](https://jobright.ai/jobs/info/6b042248c8533c23e3c34029?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 14 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Embedded Engineering Intern - Summer 2027 (U.S. Person Required)](https://jobright.ai/jobs/info/6a91e27c9864261ccd29f747?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 14 |
-| **[Qualcomm](http://www.qualcomm.com)** | **[Software Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6aadbe8a2e757fcb5c8ba2ca?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
-| ↳ | **[Multimedia Engineering Internship – Summer 2027](https://jobright.ai/jobs/info/6aad87113dbb1f8967cee0d6?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
+| **[Qualcomm](http://www.qualcomm.com)** | **[Multimedia Engineering Internship – Summer 2027](https://jobright.ai/jobs/info/6aad87113dbb1f8967cee0d6?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 14 |
 | **[Honeywell Aerospace](https://www.honeywellaerospace.com/)** | **[Software Engineering Intern - Summer 2027 (U.S. Person Required)](https://jobright.ai/jobs/info/6a91e25f8e5968545337833f?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 14 |
-| **[Armadin](https://www.armadin.com)** | **[Summer 2027 Internship -  Member of Technical Staff -  Frontend](https://jobright.ai/jobs/info/6ace8e7b4f3229123da3ce5b?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 14 |
-| **[Qualcomm](http://www.qualcomm.com)** | **[Embedded Engineering Internship - Summer 2027](https://jobright.ai/jobs/info/6ac05ffa4ac55253f5d68e5d?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 14 |
-| **[RBC](https://www.rbc.com)** | **[2027 Wealth Management, Summer Technology/Developer (4-16 months)](https://jobright.ai/jobs/info/6b1f8f6be8907145b65b3d9c?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
