@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Brown & Brown](https://bbatlanta.com)** | **[Technology Solutions Intern](https://jobright.ai/jobs/info/6ac88441c3a8af9c54a07019?utm_campaign=1079&utm_source=git)** | Daytona Beach, FL, United States | On Site | Dec 20 |
 | **[Analog Devices](http://www.analog.com)** | **[Embedded Software Engineer](https://jobright.ai/jobs/info/6ab45bb055e9168cf5ea626c?utm_campaign=1079&utm_source=git)** | Toronto, Ontario, Canada | On Site | Dec 20 |
 | **[GGP](http://www.ggp.com/)** | **[IT Intern (Summer Internship 6/7/2027 - 8/13/2027)](https://jobright.ai/jobs/info/6ad13b993d3a5aa909b38e65?utm_campaign=1079&utm_source=git)** | Chicago, IL, United States | On Site | Dec 20 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Research and Engineering Intern, Agentic Systems Intelligence – Summer 2027](https://jobright.ai/jobs/info/6b07639708b131a5c657a0ef?utm_campaign=1079&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 20 |
@@ -146,8 +147,8 @@ For a complete list, click the following sortable link below:
 | **[Zoox](https://www.zoox.com/)** | **[Software Engineer Intern, Software Platforms & Product [Summer 2027]](https://jobright.ai/jobs/info/6aed15bc465e3d23713845ec?utm_campaign=1079&utm_source=git)** | Foster City, CA, United States | Hybrid | Dec 19 |
 | **[Daikin Comfort](http://www.daikincomfort.com)** | **[Programmer Analyst Intern, Summer 2027](https://jobright.ai/jobs/info/6a98478d11f73b6462c8d988?utm_campaign=1079&utm_source=git)** | Waller, TX, United States | On Site | Dec 19 |
 | **[Uber](https://www.uber.com)** | **[Software Engineering Intern (PhD)](https://jobright.ai/jobs/info/6b25d52314df4cb6e63c79fa?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 19 |
-| **[Rivian and Volkswagen Group Technologies](https://rivianvw.tech)** | **[Software Engineering Intern - Vehicle Controls (May - December 2027)](https://jobright.ai/jobs/info/6ada8c494c3adc437cece34a?utm_campaign=1079&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 19 |
-| ↳ | **[Software Engineering Intern - Connected Systems (May - December 2027)](https://jobright.ai/jobs/info/6ada8d65950ef68d51858c58?utm_campaign=1079&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 19 |
+| **[Rivian and Volkswagen Group Technologies](https://rivianvw.tech)** | **[Software Engineering Intern - Connected Systems (May - December 2027)](https://jobright.ai/jobs/info/6ada8d65950ef68d51858c58?utm_campaign=1079&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 19 |
+| ↳ | **[Software Engineering Intern - Vehicle Controls (May - December 2027)](https://jobright.ai/jobs/info/6ada8c494c3adc437cece34a?utm_campaign=1079&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 19 |
 | ↳ | **[Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)](https://jobright.ai/jobs/info/6ab6cff3ba1c25652c61014a?utm_campaign=1079&utm_source=git)** | Champaign, IL, United States | Hybrid | Dec 19 |
 | ↳ | **[Software Engineering Intern - Embedded Platforms (Summer 2027)](https://jobright.ai/jobs/info/6ada8d65e4b94611ab85dcfe?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | Hybrid | Dec 19 |
 | ↳ | **[Software Engineering Intern - Vehicle Controls (Summer 2027)](https://jobright.ai/jobs/info/6ada8d64950ef68d51858c55?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | Hybrid | Dec 19 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[ByteDance](http://bytedance.com)** | **[Software Engineer - Graduate (CIS) - 2027 Start](https://jobright.ai/jobs/info/6b26433e14df4cb6e63c8dc2?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 19 |
 | **[Chem-Trend](http://chemtrend.com)** | **[Quality Assurance Intern](https://jobright.ai/jobs/info/6b262cce8adab3bec560d81b?utm_campaign=1079&utm_source=git)** | Howell, MI, United States | On Site | Dec 18 |
 | **[7-Eleven](http://www.7-eleven.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6aed5a25a3da3840d4abadc8?utm_campaign=1079&utm_source=git)** | Irving, TX, United States | On Site | Dec 18 |
-| **[Hakkōda, an IBM Company](https://hakkoda.io)** | **[Intern Applied AI Specialist – Cloud Full Stack Development – 2027](https://jobright.ai/jobs/info/6b2738678adab3bec560f70d?utm_campaign=1079&utm_source=git)** | Bedford, Quebec, Canada | On Site | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
