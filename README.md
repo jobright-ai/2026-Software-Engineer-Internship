@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Point72](https://www.point72.com)** | **[Quantitative Software Developer Intern](https://jobright.ai/jobs/info/6a609b51cf6cf477a0561778?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
+| **[SyntheticFi](https://www.syntheticfi.com/)** | **[Growth Engineer Intern](https://jobright.ai/jobs/info/6b2900e66b78cb638370f08d?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | Remote | Dec 21 |
+| **[ByteDance](http://bytedance.com)** | **[Cloud Acceleration Research Intern (DPU & AI Infra) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b112b43a82eed946e877349?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 21 |
 | **[Blue Ventis](blueventis.com)** | **[Engineering Development Intern](https://jobright.ai/jobs/info/6b28f5076b78cb638370ef0d?utm_campaign=1079&utm_source=git)** | San Jose, CA, United States | On Site | Dec 21 |
 | **[Bobcat Company](https://www.bobcat.com)** | **[Embedded Software Engineer Student Experience - Summer 2027 Job Details / Doosan Corp](https://jobright.ai/jobs/info/6af46807cd7be4db20d851e7?utm_campaign=1079&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 21 |
 | **[Virtusa](http://www.virtusa.com)** | **[Intern - Technology](https://jobright.ai/jobs/info/6b28b3be14df4cb6e63cdd0c?utm_campaign=1079&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 20 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Uber](https://www.uber.com)** | **[Software Engineering Intern (PhD)](https://jobright.ai/jobs/info/6b25d52314df4cb6e63c79fa?utm_campaign=1079&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 19 |
 | **[Rivian and Volkswagen Group Technologies](https://rivianvw.tech)** | **[Software Engineering Intern - Vehicle Controls (May - December 2027)](https://jobright.ai/jobs/info/6ada8c494c3adc437cece34a?utm_campaign=1079&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 19 |
 | ↳ | **[Software Engineering Intern - Connected Systems (May - December 2027)](https://jobright.ai/jobs/info/6ada8d65950ef68d51858c58?utm_campaign=1079&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 19 |
-| ↳ | **[Embedded Systems Software Engineering Intern at UIUC Research Park (January- August 2027)](https://jobright.ai/jobs/info/6ab6cff3ba1c25652c61014a?utm_campaign=1079&utm_source=git)** | Champaign, IL, United States | Hybrid | Dec 19 |
-| ↳ | **[Software Engineering Intern - Embedded Platforms (Summer 2027)](https://jobright.ai/jobs/info/6ada8d65e4b94611ab85dcfe?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | Hybrid | Dec 19 |
-| ↳ | **[Software Engineering Intern - Vehicle Controls (Summer 2027)](https://jobright.ai/jobs/info/6ada8d64950ef68d51858c55?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | Hybrid | Dec 19 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
