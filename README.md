@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Complication](https://trycomplication.com/)** | **[Formal Methods Intern, Contract Logic — Spring 2027](https://jobright.ai/jobs/info/6b371d016887318a209d2459?utm_campaign=1079&utm_source=git)** | United States | Remote | Dec 31 |
 | **[Palantir Technologies](http://www.palantir.com)** | **[Software Engineer, Internship - Privacy & Civil Liberties Engineering](https://jobright.ai/jobs/info/6a42d0df6a9c2774b3fa7686?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | **[Stuller, Inc.](http://stuller.com)** | **[Design Technologist Intern](https://jobright.ai/jobs/info/6b36de804d43cd23618cfa35?utm_campaign=1079&utm_source=git)** | Lafayette, LA, United States | On Site | Dec 31 |
 | **[IBM](http://www.ibm.com)** | **[AI Native Hardware & Software Codesign internship 2027](https://jobright.ai/jobs/info/6b36a1556887318a209d0d4e?utm_campaign=1079&utm_source=git)** | Yorktown Heights, New York, United States | On Site | Dec 31 |
@@ -89,7 +90,8 @@ For a complete list, click the following sortable link below:
 | **[DENSO in North America](https://www.denso.com)** | **[Summer 2027 Internship Opportunities](https://jobright.ai/jobs/info/6abaf4193db4ca81fc7c56d6?utm_campaign=1079&utm_source=git)** | Southfield, MI, United States | On Site | Dec 31 |
 | **[Amazon](https://amazon.com)** | **[Front-End Engineer Internship – 2027 (US)](https://jobright.ai/jobs/info/6b06de2de9f77ff31f6cf3a4?utm_campaign=1079&utm_source=git)** | Seattle, WA, United States | On Site | Dec 31 |
 | **[Parker Hannifin](http://www.parker.com)** | **[Intern - Embedded Software Engineer](https://jobright.ai/jobs/info/6b1a34b347779124769ae47c?utm_campaign=1079&utm_source=git)** | Livermore, CA, United States | On Site | Dec 31 |
-| ↳ | **[Intern - Embedded Software Engineer](https://jobright.ai/jobs/info/6b1a2dc382dc2339512e3cf6?utm_campaign=1079&utm_source=git)** | Livermore, CA, United States | On Site | Dec 31 |
+| **[Amazon](https://amazon.com)** | **[Software Development Engineer Intern, AWS Database - 2027 (US)](https://jobright.ai/jobs/info/6abd4fd1d9621c5b2838b807?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 31 |
+| **[Parker Hannifin](http://www.parker.com)** | **[Intern - Embedded Software Engineer](https://jobright.ai/jobs/info/6b1a2dc382dc2339512e3cf6?utm_campaign=1079&utm_source=git)** | Livermore, CA, United States | On Site | Dec 31 |
 | **[SetPoint Medical](http://www.setpointmedical.com)** | **[Quality, Software Validation Internship/Co-Op](https://jobright.ai/jobs/info/6b36b2e22b2a00ec06fcd5f6?utm_campaign=1079&utm_source=git)** | Valencia, CA, United States | On Site | Dec 31 |
 | **[Amazon](https://amazon.com)** | **[Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)](https://jobright.ai/jobs/info/6ab5bc02b3db59402d0fecc2?utm_campaign=1079&utm_source=git)** | Jessup, MD, United States | On Site | Dec 31 |
 | ↳ | **[Software Development Engineer Intern/Co-Op, ROBOTICS -  2027](https://jobright.ai/jobs/info/6a9a2881551435518ebf3188?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 31 |
@@ -104,7 +106,6 @@ For a complete list, click the following sortable link below:
 | **[PTC](https://www.ptc.com/en)** | **[Onshape SysOps Intern (Summer 2027)](https://jobright.ai/jobs/info/6ae07ff70a4cc7090f987832?utm_campaign=1079&utm_source=git)** | Boston, MA, United States | On Site | Dec 31 |
 | **[Unum](http://www.unum.com)** | **[IT Intern (Summer 2027)](https://jobright.ai/jobs/info/6afc98fbd39be3a9f0be58cd?utm_campaign=1079&utm_source=git)** | Chattanooga, TN, United States | Hybrid | Dec 31 |
 | **[Overland AI](https://www.overland.ai)** | **[Internship - Software Engineering](https://jobright.ai/jobs/info/6ac54a344ac55253f5d75c3d?utm_campaign=1079&utm_source=git)** | Seattle, WA, United States | On Site | Dec 31 |
-| **[Amazon](https://amazon.com)** | **[Software Development Engineer Intern, AWS Database - 2027 (US)](https://jobright.ai/jobs/info/6abd4fd1d9621c5b2838b807?utm_campaign=1079&utm_source=git)** | Austin, TX, United States | On Site | Dec 31 |
 | **[Intuitive Machines](https://www.intuitivemachines.com)** | **[Intern, Flight Software Integrated Computer Unit (ICU)](https://jobright.ai/jobs/info/6b1a1a25cb7d2a9b3f64d7ae?utm_campaign=1079&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 31 |
 | **[Courier Health](https://www.courierhealth.com)** | **[Software Engineering Intern (Summer 2027)](https://jobright.ai/jobs/info/6ac51cc00e027c0f3b3acdc3?utm_campaign=1079&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | **[Eulerity](https://www.eulerity.com)** | **[Backend Developer Intern](https://jobright.ai/jobs/info/6a9740adb22f636c81416f5d?utm_campaign=1079&utm_source=git)** | New York, NY, United States | Hybrid | Dec 31 |
@@ -141,20 +142,19 @@ For a complete list, click the following sortable link below:
 | **[Precision Drilling](https://www.precisiondrilling.com/)** | **[SAP Development - Intern](https://jobright.ai/jobs/info/6b28e782b389ac6326aca6f8?utm_campaign=1079&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 30 |
 | **[L3Harris Technologies](https://www.l3harris.com)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6afb508c7d1820d918c28dd6?utm_campaign=1079&utm_source=git)** | Rochester, NY, United States | On Site | Dec 30 |
 | **[OTTO Engineering, Inc.](http://www.ottoexcellence.com)** | **[Embedded Software Intern - Communications - Summer 2027](https://jobright.ai/jobs/info/6ae4ad91d7424a2a828e77cb?utm_campaign=1079&utm_source=git)** | Carpentersville, IL, United States | On Site | Dec 30 |
-| **[L3Harris Technologies](https://www.l3harris.com)** | **[Software Engineering Intern](https://jobright.ai/jobs/info/6af82a4842ae65e2c8f3b3cd?utm_campaign=1079&utm_source=git)** | Rochester, NY, United States, 14610-1839 | On Site | Dec 30 |
-| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140bd677e3753873e205ca?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140be2b9c61e97cf3d1ea3?utm_campaign=1079&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineer Intern](https://jobright.ai/jobs/info/6af82a804ddfc50167b9612e?utm_campaign=1079&utm_source=git)** | Rochester, NY, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineering Intern (Melbourne, FL)](https://jobright.ai/jobs/info/6b140bc4b9c61e97cf3d1e4e?utm_campaign=1079&utm_source=git)** | Melbourne, Florida, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140b4a05340fd786c522de?utm_campaign=1079&utm_source=git)** | Clifton, NJ, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineer Intern](https://jobright.ai/jobs/info/6af82a4434e2d29dcb7534ee?utm_campaign=1079&utm_source=git)** | Rochester, NY, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineer Intern](https://jobright.ai/jobs/info/6af82a4dcb5a5d4a77fca51f?utm_campaign=1079&utm_source=git)** | Lynchburg, VA, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6af82a4942ae65e2c8f3b3d1?utm_campaign=1079&utm_source=git)** | San Diego, CA, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140bd677e3753873e205c9?utm_campaign=1079&utm_source=git)** | Rochester, NY, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineering Intern (Carlsbad, CA)](https://jobright.ai/jobs/info/6b140b4cb9c61e97cf3d1d1b?utm_campaign=1079&utm_source=git)** | Carlsbad, CA, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b140be0b9c61e97cf3d1ea1?utm_campaign=1079&utm_source=git)** | Rochester, NY, United States | On Site | Dec 30 |
+| **[L3Harris Technologies](https://www.l3harris.com)** | **[Software Engineer Intern](https://jobright.ai/jobs/info/6af82a4434e2d29dcb7534ee?utm_campaign=1079&utm_source=git)** | Rochester, NY, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b05bbff2cb8a4d8561c61ad?utm_campaign=1079&utm_source=git)** | Carlsbad, CA, United States | On Site | Dec 30 |
 | ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b04c5d27fd2e33bde0975e4?utm_campaign=1079&utm_source=git)** | Rochester, New York, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6af82a4886a9b19681af7f6d?utm_campaign=1079&utm_source=git)** | Bristol, PA, United States | On Site | Dec 30 |
-| ↳ | **[Software Engineering Intern (Melbourne, FL)](https://jobright.ai/jobs/info/6af82a4dcb5a5d4a77fca51e?utm_campaign=1079&utm_source=git)** | Melbourne, FL, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineer Intern Job Details / L3HHCM20](https://jobright.ai/jobs/info/6b140c0994d171c12f0e3deb?utm_campaign=1079&utm_source=git)** | Lynchburg, VA, United States | On Site | Dec 30 |
 | ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b04c5f6b4933fb9f436163f?utm_campaign=1079&utm_source=git)** | Clifton, NJ, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140be8b9c61e97cf3d1ea8?utm_campaign=1079&utm_source=git)** | Bristol, PA, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140bda05340fd786c5246e?utm_campaign=1079&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140b4a05340fd786c522de?utm_campaign=1079&utm_source=git)** | Clifton, NJ, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineer Intern](https://jobright.ai/jobs/info/6b140be0b9c61e97cf3d1ea1?utm_campaign=1079&utm_source=git)** | Rochester, NY, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineer Intern](https://jobright.ai/jobs/info/6af82a4dcb5a5d4a77fca51f?utm_campaign=1079&utm_source=git)** | Lynchburg, VA, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineering Intern (Melbourne, FL)](https://jobright.ai/jobs/info/6af82a4dcb5a5d4a77fca51e?utm_campaign=1079&utm_source=git)** | Melbourne, FL, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140bcab9c61e97cf3d1e6c?utm_campaign=1079&utm_source=git)** | Carlsbad, CA, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140bd677e3753873e205c9?utm_campaign=1079&utm_source=git)** | Rochester, NY, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineering Intern](https://jobright.ai/jobs/info/6b140bbe19a2251d9057f455?utm_campaign=1079&utm_source=git)** | Rochester, New York, United States | On Site | Dec 30 |
+| ↳ | **[Software Engineering Intern (Carlsbad, CA)](https://jobright.ai/jobs/info/6b140b4cb9c61e97cf3d1d1b?utm_campaign=1079&utm_source=git)** | Carlsbad, CA, United States | On Site | Dec 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
